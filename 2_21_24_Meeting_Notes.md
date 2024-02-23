@@ -1,5 +1,5 @@
 ### Key Points
-- Backend-as-a-service: firebase
-- In person sprints Mondays, Wednesdays
+- Discussed frameworks such as Node and React, decided upon Backend-as-a-service: firebase
+- Scheduled In person sprints Mondays, Wednesdays
 - Dennis handles backend
-- Add registration page
+- Added registration page to our html pages
