@@ -12,4 +12,4 @@ Discussion
 - 
 
 Next Week's Tasks
-- Brandon: finish history page integration with firebase api and testing
+- Brandon: finish history page integration with firebase api and testing; add styling for mobile
