@@ -1,4 +1,4 @@
-Retrospective
+Review
 - Created and styled history page
 - Styled Login page
 - Created and styled mobile home page
@@ -13,3 +13,8 @@ Discussion
 
 Next Week's Tasks
 - Brandon: finish history page integration with firebase api and testing; add styling for mobile
+
+
+Retrospective
+- Our group is not very responsive on slack, so we decided that we would meet in person on mondays and wednesdays to address any potential issues 
+- 
